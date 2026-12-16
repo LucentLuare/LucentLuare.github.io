@@ -1,0 +1,330 @@
+{
+ "version": 1,
+ "official": true,
+ "song": {
+  "title": "테스트 곡",
+  "youtube": "",
+  "bpm": 120,
+  "offset": 0,
+  "duration": 32,
+  "highlight": {
+   "b1": 24,
+   "b2": 60
+  },
+  "difficulty": 1,
+  "background": ""
+ },
+ "boss": {
+  "name": "테스트 보스",
+  "level": 5,
+  "element": "AQUA",
+  "image": "",
+  "shield": ""
+ },
+ "field": [
+  {
+   "b": 0,
+   "x1": 0.15,
+   "x2": 0.85
+  }
+ ],
+ "autoMove": [
+  {
+   "b": 30,
+   "len": 2,
+   "edge": "R"
+  }
+ ],
+ "scroll": [
+  {
+   "b": 0,
+   "speed": 1.0
+  }
+ ],
+ "guides": [
+  {
+   "id": "g1",
+   "color": "R",
+   "points": [
+    {
+     "b": 0,
+     "x": 0.3
+    },
+    {
+     "b": 64,
+     "x": 0.3
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "color": "G",
+   "points": [
+    {
+     "b": 0,
+     "x": 0.5
+    },
+    {
+     "b": 64,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "color": "B",
+   "points": [
+    {
+     "b": 0,
+     "x": 0.7
+    },
+    {
+     "b": 64,
+     "x": 0.7
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "b": 4,
+   "type": "tap",
+   "guide": "g1"
+  },
+  {
+   "b": 5,
+   "type": "tap",
+   "guide": "g2"
+  },
+  {
+   "b": 6,
+   "type": "tap",
+   "guide": "g3"
+  },
+  {
+   "b": 7,
+   "type": "tap",
+   "guide": "g1"
+  },
+  {
+   "b": 8,
+   "type": "tap",
+   "guide": "g2"
+  },
+  {
+   "b": 9,
+   "type": "tap",
+   "guide": "g3"
+  },
+  {
+   "b": 10,
+   "type": "hold",
+   "guide": "g1",
+   "len": 2,
+   "tick": 0.5
+  },
+  {
+   "b": 13,
+   "type": "flick",
+   "guide": "g2",
+   "dir": "L"
+  },
+  {
+   "b": 14,
+   "type": "wall",
+   "side": "L"
+  },
+  {
+   "b": 15,
+   "type": "wall",
+   "side": "R"
+  },
+  {
+   "b": 16,
+   "type": "bell",
+   "x": 0.5
+  },
+  {
+   "b": 17,
+   "type": "bullet",
+   "x": 0.8
+  },
+  {
+   "b": 18,
+   "type": "tap",
+   "guide": "g3"
+  },
+  {
+   "b": 19,
+   "type": "tap",
+   "guide": "g2"
+  },
+  {
+   "b": 20,
+   "type": "hold",
+   "guide": "g3",
+   "len": 2,
+   "tick": 0.5
+  },
+  {
+   "b": 23,
+   "type": "wallhold",
+   "side": "R",
+   "len": 2,
+   "tick": 0.5
+  },
+  {
+   "b": 24,
+   "type": "tap",
+   "guide": "g1"
+  },
+  {
+   "b": 25,
+   "type": "tap",
+   "guide": "g2"
+  },
+  {
+   "b": 26,
+   "type": "flick",
+   "guide": "g3",
+   "dir": "R"
+  },
+  {
+   "b": 27,
+   "type": "bell",
+   "x": 0.4
+  },
+  {
+   "b": 28,
+   "type": "tap",
+   "guide": "g1"
+  },
+  {
+   "b": 29,
+   "type": "tap",
+   "guide": "g2"
+  },
+  {
+   "b": 30,
+   "type": "tap",
+   "guide": "g3"
+  },
+  {
+   "b": 31,
+   "type": "bullet",
+   "x": 0.2,
+   "strong": true
+  },
+  {
+   "b": 32,
+   "type": "hold",
+   "guide": "g2",
+   "len": 3,
+   "tick": 0.5
+  },
+  {
+   "b": 36,
+   "type": "wall",
+   "side": "L"
+  },
+  {
+   "b": 37,
+   "type": "wall",
+   "side": "R"
+  },
+  {
+   "b": 38,
+   "type": "bell",
+   "x": 0.6
+  },
+  {
+   "b": 39,
+   "type": "tap",
+   "guide": "g1"
+  },
+  {
+   "b": 40,
+   "type": "tap",
+   "guide": "g2"
+  },
+  {
+   "b": 41,
+   "type": "tap",
+   "guide": "g3"
+  },
+  {
+   "b": 42,
+   "type": "flick",
+   "guide": "g1",
+   "dir": "L"
+  },
+  {
+   "b": 43,
+   "type": "tap",
+   "guide": "g2"
+  },
+  {
+   "b": 44,
+   "type": "hold",
+   "guide": "g1",
+   "len": 2,
+   "tick": 0.5
+  },
+  {
+   "b": 47,
+   "type": "bullet",
+   "x": 0.5
+  },
+  {
+   "b": 48,
+   "type": "tap",
+   "guide": "g3"
+  },
+  {
+   "b": 49,
+   "type": "tap",
+   "guide": "g2"
+  },
+  {
+   "b": 50,
+   "type": "tap",
+   "guide": "g1"
+  },
+  {
+   "b": 51,
+   "type": "bell",
+   "x": 0.5
+  },
+  {
+   "b": 52,
+   "type": "wall",
+   "side": "L"
+  },
+  {
+   "b": 53,
+   "type": "wall",
+   "side": "R"
+  },
+  {
+   "b": 54,
+   "type": "tap",
+   "guide": "g2"
+  },
+  {
+   "b": 55,
+   "type": "tap",
+   "guide": "g3"
+  },
+  {
+   "b": 56,
+   "type": "flick",
+   "guide": "g2",
+   "dir": "R"
+  },
+  {
+   "b": 58,
+   "type": "tap",
+   "guide": "g1"
+  }
+ ]
+}
